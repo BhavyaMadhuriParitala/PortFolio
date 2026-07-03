@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>BHAVYA MADHURI PARITALA</title>
+    <marquee>
+        <font color="red">
+            Here all kinds of technical services are available. For more information DM through gmail or LinkedIn
+        </font>
+    </marquee>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(270deg, #dcaaff, #e1d6d6, #d8affa);
+            color: #333;
+            line-height: 1.7;
+            padding: 40px 80px;
+        }
+
+        /* Main Heading */
+
+        h1 {
+            text-align: center;
+            color: #214478;
+            font-size: 42px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: #214478;
+            margin: 35px 0 15px;
+            font-size: 28px;
+            position: relative;
+        }
+
+        h2::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #4f8dfd;
+            margin-top: 6px;
+            border-radius: 10px;
+        }
+
+        h3 {
+            text-align: center;
+            color: #750a40;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: #061b38;
+            margin: 35px 0;
+        }
+
+        /* About Card */
+
+        div[style] {
+            background: white;
+            width: 320px !important;
+            margin: 25px auto;
+            border: none !important;
+            border-radius: 18px;
+            padding: 30px !important;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+            transition: .35s;
+        }
+
+        div[style]:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .15);
+        }
+
+        /* Paragraph */
+
+        p {
+            margin: 18px 0;
+            font-size: 17px;
+        }
+
+        /* Lists */
+
+        ul {
+            margin-left: 30px;
+            margin-top: 10px;
+        }
+
+        li {
+            padding: 6px 0;
+            font-size: 17px;
+        }
+
+        li::marker {
+            color: #4f8dfd;
+            font-size: 18px;
+        }
+
+        /* Tooltip */
+
+        .tooltip {
+            position: relative;
+            display: inline-block;
+            color: #04501f;
+            font-weight: bold;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .tooltip:hover {
+            color: #0047b3;
+        }
+
+
+        /* Popup */
+
+        .info {
+            display: none;
+            position: absolute;
+            top: 35px;
+            left: 0;
+            width: 340px;
+            background: rgba(255, 255, 255, .96);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 18px;
+            border: 1px solid #dbe8ff;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, .18);
+            animation: fade .3s ease;
+            z-index: 100;
+        }
+
+        .tooltip:hover>.info {
+            display: block;
+        }
+
+        /* Nested Tooltip */
+
+        .subtooltip {
+            color: #2563eb;
+            font-weight: 600;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .subinfo {
+            display: none;
+            position: absolute;
+            left: 330px;
+            top: 0;
+            width: 300px;
+            background: #fffef8;
+            border-radius: 15px;
+            padding: 18px;
+            border: 1px solid #ece2b8;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .18);
+            animation: fade .3s ease;
+        }
+
+        .subtooltip:hover>.subinfo {
+            display: block;
+        }
+
+        /* Footer */
+
+        center:last-child {
+            margin-top: 40px;
+            color: #666;
+            font-style: italic;
+        }
+
+        /* Animation */
+
+        @keyframes fade {
+
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+        }
+
+        /* Responsive */
+
+        @media(max-width:768px) {
+
+            body {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            div[style] {
+                width: 100% !important;
+            }
+
+            .info {
+                width: 280px;
+            }
+
+            .subinfo {
+                position: relative;
+                left: 0;
+                width: 100%;
+                margin-top: 10px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body bgcolor="lightcyan" text="black" link="blue" vlink="purple" alink="green">
+
+    <center>
+        <h1>
+            <font color="navy">BHAVYA MADHURI PARITALA</font>
+        </h1>
+
+        <h3>
+            <font color="green">
+                B.Tech Student | AI & ML Enthusiast | Python Developer
+            </font>
+        </h3>
+    </center>
+
+    <hr color="blue">
+
+    <h2>
+        <font color="darkred">Career Objective</font>
+    </h2>
+
+    <p>
+        To become an AI Engineer and build innovative AI solutions that solve
+        real-world problems and help people learn better.
+    </p>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">About Me</font>
+    </h2>
+
+    <p>
+        I am a B.tech student, passionate about
+
+        <span>
+            <span>
+                <span class="tooltip">
+                    AI
+
+                    <span class="info">
+
+                        <b>Artificial Intelligence</b>
+                        <br><br>
+
+                        AI is the field of creating
+
+                        <span class="tooltip">
+                            intelligent systems
+
+                            <span class="info">
+                                <b>Intelligent Systems</b>
+                                <br><br>
+
+                                Intelligent systems are advanced
+                                machines or software that perceive
+                                their environment, analyze data,
+                                and learn to make informed decisions
+                                without constant human intervention.
+                            </span>
+
+                        </span>
+
+                        that can learn, reason, and solve problems.
+
+                        <br><br>
+
+                    </span>
+
+                </span>
+
+                and
+                <span class="tooltip">
+                    ML
+
+                    <span class="info">
+
+                        <b>Machine Learnig</b>
+                        <br><br>
+
+                        Machine Learning (ML) is a branch of Artificial Intelligence (AI) that
+                        enables computers to learn from
+                        <span class="tooltip">
+                            data
+                            <spam class="info">
+                                Data is a collection of facts or information that can be analyzed to gain insights or
+                                make
+                                decisions.
+                            </span>
+                        </span>
+
+
+                    </span>
+                </span>
+
+                and improve their
+                performance without being explicitly programmed for every task.
+
+            </span>
+        </span>
+        I enjoy building projects that solve
+        real-world problems and continuously learning new technologies.
+        My goal is to create intelligent solutions that make a positive impact.
+    </p>
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Skills</font>
+    </h2>
+
+    <ul>
+        <li>Python</li>
+        <li>C Programming</li>
+        <li>Machine Learning</li>
+        <li>Problem Solving</li>
+        <li>Git & GitHub</li>
+    </ul>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Projects</font>
+    </h2>
+
+    <h3>AI Job Recommendation System</h3>
+    <p>
+        Developed a system that recommends jobs based on user skills using Python.
+    </p>
+    <h3>Portfolio</h3>
+    <p>
+        Developed a portfolio regarding my achievements by using HTML and CSS.
+    </p>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Education</font>
+    </h2>
+
+    <table border="1" bgcolor="lightyellow" cellpadding="10">
+        <tr>
+            <th>Qualification</th>
+            <th>Branch</th>
+            <th>Institution</th>
+            <th>Year</th>
+        </tr>
+
+        <tr>
+            <td>B.Tech</td>
+            <td>CSM</td>
+            <td>SBIT</td>
+            <td>2025 - 2029</td>
+        </tr>
+
+        <tr>
+            <td>Intermediate</td>
+            <td>MPC</td>
+            <td>Siri Chaitanya Junior College</td>
+            <td>2023 - 2025</td>
+        </tr>
+
+        <tr>
+            <td>SSC</td>
+            <td>SCERT</td>
+            <td>Wonder Kids High School</td>
+            <td>2023</td>
+        </tr>
+    </table>
+    <div>
+
+    </div>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Certifications</font>
+    </h2>
+
+    <ul>
+        <li>Python Programming Certificate</li>
+        <li>Machine Learning Fundamentals</li>
+        <li>Data Science Workshop</li>
+        <li>Web Development Basics</li>
+    </ul>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Internships & Experience</font>
+    </h2>
+
+    <p>
+        Looking for opportunities in AI, Machine Learning,
+        Data Science, and Software Development.
+    </p>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Achievements</font>
+    </h2>
+
+    <ul>
+        <li>Campus Ambassador Representative</li>
+        <li>Participated in Hackathons</li>
+        <li>Built AI & ML Projects</li>
+        <li>Active Technical Community Member</li>
+    </ul>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Languages Known</font>
+    </h2>
+
+    <ul>
+        <li>English</li>
+        <li>Telugu</li>
+        <li>Hindi</li>
+    </ul>
+
+    <hr color="green">
+
+    <fieldset>
+
+        <legend>Quick Facts</legend>
+
+        <ul>
+            <li>AI & ML Enthusiast</li>
+            <li>Python Developer</li>
+            <li>B.Tech Student</li>
+        </ul>
+
+    </fieldset>
+
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Hobbies</font>
+    </h2>
+
+    <ul>
+        <li>Coding</li>
+        <li>Reading Technology Articles</li>
+        <li>Learning AI Tools</li>
+        <li>Participating in Coding Challenges</li>
+    </ul>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Family Details</font>
+    </h2>
+
+    <ul>
+        <li><b>Father Name:</b> Paritala Sukumar</li>
+        <li><b>Mother Name:</b> Paritala Sireesha</li>
+        <li><b>Father phno:</b> 9866925649</li>
+        <li><b>Mother phno:</b> 9000837579</li>
+    </ul>
+
+    <hr color="green">
+
+    <h2>
+        <font color="darkred">Contact Information</font>
+    </h2>
+
+    <p>
+        <b>Email:</b><a
+            href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=new">paritalabhavyamadhuri@gmail.com</a>
+    </p>
+
+    <p>
+        <b>Phone:</b> +91 7386645469
+    </p>
+
+    <p>
+        <b>LinkedIn:</b>
+        <a href="https://www.linkedin.com/in/bhavya-madhuri-paritala-7836ab336/">
+            Visit My LinkedIn Profile
+        </a>
+    </p>
+
+    <p>
+        <b>GitHub:</b>
+        <a href="https://github.com/suhaa6254/DecodeLabs-Internship">
+            Visit My GitHub
+        </a>
+    </p>
+
+    <hr color="blue">
+
+    <center>
+        <h3>
+            <font color="navy">
+                Thank You For Visiting My Portfolio
+            </font>
+        </h3>
+
+        <p>
+            © 2026 bhavya madhuri | All Rights Reserved
+        </p>
+    </center>
+
+</body>
+
+</html>
